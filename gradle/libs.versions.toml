@@ -2,11 +2,11 @@
 kotlin = "2.4.21"
 kotlinx = "1.11.0"
 jackson = "2.23.0"
-arrow = "2.3.0"
+arrow = "2.3.0.1"
 micrometer-prometheus = "1.18.0"
-dbscheduler = "17.2.0"
+dbscheduler = "17.3.0"
 slf4j = "2.0.20"
-ktor = "3.6.1"
+ktor = "3.6.2"
 koin = "4.2.2"
 mongodb = "5.15.0"
 
@@ -64,7 +64,7 @@ kotest-property-jvm = { module = "io.kotest:kotest-property-jvm", version.ref = 
 datafaker = { module = "net.datafaker:datafaker", version = "2.7.0" }
 kotlinlogging = { module = "io.github.oshai:kotlin-logging", version = "8.0.7" }
 hikari = { module = "com.zaxxer:HikariCP", version = "7.1.0" }
-postgresql = { module = "org.postgresql:postgresql", version = "42.7.14" }
+postgresql = { module = "org.postgresql:postgresql", version = "42.7.15" }
 testcontainers-postgresql = { module = "org.testcontainers:testcontainers-postgresql", version = "2.0.5" }
 testcontainers-mongo = { module = "org.testcontainers:testcontainers-mongodb", version = "2.0.5" }
 
