@@ -61,7 +61,7 @@ mongodb-kotlin-coroutine = { module = "org.mongodb:mongodb-driver-kotlin-corouti
 ## Testing
 kotest-runner-junit5 = { module = "io.kotest:kotest-runner-junit5", version.ref = "kotest" }
 kotest-property-jvm = { module = "io.kotest:kotest-property-jvm", version.ref = "kotest" }
-datafaker = { module = "net.datafaker:datafaker", version = "2.7.0" }
+datafaker = { module = "net.datafaker:datafaker", version = "3.0.0" }
 kotlinlogging = { module = "io.github.oshai:kotlin-logging", version = "8.0.7" }
 hikari = { module = "com.zaxxer:HikariCP", version = "7.1.0" }
 postgresql = { module = "org.postgresql:postgresql", version = "42.7.15" }
